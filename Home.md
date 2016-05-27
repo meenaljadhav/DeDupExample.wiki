@@ -1,6 +1,6 @@
-# Problem: Implement 3 methods that can be used to return an array that has no duplicates.
+### Problem: Implement 3 methods that can be used to return an array that has no duplicates.
 
-## Solution1:
+ **Solution1:**
 Implementation using Hash Set Data Structure.
 Advantage - Use of standard java data structure. Reduced development effort by using core collection classes rather than implementing our own collection classes.
 
@@ -16,7 +16,7 @@ Output from Set Implementation has 28 elements and took 1 milliseconds
 
 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 10000 16 17 18 19 20 85 86 25 26 34 43 45 
 
-##Solution 2:
+**Solution 2:**
 Removes Duplicates using additional primitive int array.
 
 Advantage - Use of primitive array.
@@ -32,7 +32,7 @@ Output from Array Implementation has 28 elements and took 1 milliseconds
 
 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 25 26 34 43 45 85 86 10000 
 
-##Solution 3:
+**Solution 3:**
 Removes duplicates with the use of Array List.
 
 Advantage - Use of standard Java Data Structure. Array List maintains the order of input array.
