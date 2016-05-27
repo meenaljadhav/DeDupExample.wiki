@@ -2,6 +2,7 @@
 
  **Solution1:**
 Implementation using Hash Set Data Structure.
+
 Advantage - Use of standard java data structure. Reduced development effort by using core collection classes rather than implementing our own collection classes.
 
 Disadvantage - Multiple looping of input dataset. Once to add to set and then to convert back into int array as return value.
