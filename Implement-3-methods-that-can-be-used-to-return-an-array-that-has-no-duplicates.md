@@ -1,4 +1,3 @@
-### Problem: Implement 3 methods that can be used to return an array that has no duplicates.
 
  **Solution1:**
 Implementation using Hash Set Data Structure.
